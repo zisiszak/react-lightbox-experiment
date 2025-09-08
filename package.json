@@ -2,19 +2,22 @@
 	"name": "react-lightbox-experiment",
 	"version": "1.0.0",
 	"description": "A React Lightbox.",
+	"type": "module",
 	"scripts": {
-		"prettify": "prettier . --write"
+		"prettify": "prettier . --write",
+		"demo": "vite"
 	},
 	"author": "",
 	"license": "MIT",
 	"dependencies": {
+		"lucide-react": "^0.542.0",
 		"modern-normalize": "^3.0.1",
 		"react": "^19.1.1",
 		"react-dom": "^19.1.1",
-		"tailwindcss": "^4.1.13"
+		"tailwindcss": "^4.1.13",
+		"@tailwindcss/vite": "^4.1.13"
 	},
 	"devDependencies": {
-		"@tailwindcss/vite": "^4.1.13",
 		"@types/react": "^19.1.12",
 		"@types/react-dom": "^19.1.9",
 		"eslint": "^9.35.0",
